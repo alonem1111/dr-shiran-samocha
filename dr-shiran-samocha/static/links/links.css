@@ -150,6 +150,45 @@ button { font-family: inherit; }
   font-style: italic;
   letter-spacing: 0.1em;
   color: var(--gold);
+  margin-bottom: 1.1rem;
+}
+
+/* ========= Socials row ========= */
+.socials {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+}
+
+.social {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--gold);
+  background: rgba(34, 27, 20, 0.55);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+  transition: var(--transition);
+}
+
+.social svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social:hover,
+.social:focus-visible {
+  transform: translateY(-2px);
+  color: #fff;
+  background: linear-gradient(135deg, var(--gold-soft), var(--gold-dark));
+  border-color: var(--gold-soft);
+  box-shadow: 0 8px 20px rgba(201, 168, 118, 0.35);
+  outline: none;
 }
 
 /* ========= Buttons ========= */
@@ -300,6 +339,35 @@ button { font-family: inherit; }
   color: var(--text-muted);
   opacity: 0.6;
   letter-spacing: 0.04em;
+}
+
+/* ========= Accessibility FAB ========= */
+.a11y-fab {
+  position: fixed;
+  bottom: 18px;
+  left: 18px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-soft) 0%, var(--gold) 55%, var(--gold-dark) 100%);
+  color: var(--ink);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45), 0 0 0 2px rgba(21, 17, 13, 0.6);
+  transition: var(--transition);
+  z-index: 100;
+}
+
+.a11y-fab svg {
+  width: 24px;
+  height: 24px;
+}
+
+.a11y-fab:hover,
+.a11y-fab:focus-visible {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 12px 28px rgba(201, 168, 118, 0.5), 0 0 0 2px rgba(21, 17, 13, 0.6);
+  outline: none;
 }
 
 /* ========= Responsive ========= */
