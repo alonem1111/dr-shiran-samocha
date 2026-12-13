@@ -1085,3 +1085,27 @@ button {
     max-width: 400px;
   }
 }
+
+/* WhatsApp float (opposite corner from .book-float) */
+.wa-float {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  z-index: 99;
+  transition: var(--transition);
+}
+.wa-float svg { width: 30px; height: 30px; }
+.wa-float:hover { transform: translateY(-2px); }
+/* h1 brings a default top margin the old <p> didn't have */
+h1.hero__tagline-he { margin-top: 0; }
+/* leave room for the WhatsApp button on narrow phones */
+.book-float { max-width: min(260px, calc(100vw - 3rem - 56px - 1rem)); }
